@@ -1,6 +1,11 @@
+
 # Browser AI Agent 🤖
 
-An AI-powered browser automation tool that can perform various web tasks using natural language commands. Built with TypeScript, Puppeteer, and OpenAI.
+**Experimental Project: Automating Job Applications on the Web**
+
+This project began as an experiment to explore and automate the process of applying for jobs online using AI-powered browser automation. The goal is to streamline and test the end-to-end workflow of searching for jobs, navigating to job listings, filling out application forms, and submitting applications—all through natural language commands and intelligent automation.
+
+Built with TypeScript, Puppeteer, and OpenAI, this tool is designed to help understand the challenges and possibilities of automating real-world job application processes on the web.
 
 ## Features
 
