@@ -1,0 +1,5 @@
+# Ignore screenshots and node_modules directories
+screenshots/
+node_modules/
+
+.env
